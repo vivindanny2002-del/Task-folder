@@ -5,6 +5,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 // import FormValidation from './components/Formvalidaton';
 import Newform from './components/Newform';
 import Formv from './components/Formv';
+import GoogleAuth from './components/GoogleAuth';
 // import Studentmanagement from './components/Studentmanagement';
 // import Teas from './components/Teas';
 
@@ -20,6 +21,7 @@ function App() {
           {/* <Route path='/Validation' element={<FormValidation/>}></Route> */}
           <Route path='/Newform' element={<Newform />}></Route>
           <Route path='/formv' element={<Formv />}></Route>
+          <Route path='/auth' element={<GoogleAuth />}></Route>
 
         </Routes>
       </BrowserRouter>
