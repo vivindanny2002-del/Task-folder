@@ -21,7 +21,7 @@ function App() {
           {/* <Route path='/Validation' element={<FormValidation/>}></Route> */}
           <Route path='/Newform' element={<Newform />}></Route>
           <Route path='/formv' element={<Formv />}></Route>
-          <Route path='/auth' element={<GoogleAuth />}></Route>
+          <Route path='' element={<GoogleAuth />}></Route>
 
         </Routes>
       </BrowserRouter>
